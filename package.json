@@ -1,0 +1,39 @@
+{
+  "name": "daily-collection",
+  "version": "1.0.0",
+  "description": "FinCollect Pro — Daily Collection Management System for Financial Institutes",
+  "private": true,
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "lint": "eslint src --ext .js,.jsx"
+  },
+  "dependencies": {
+    "react": "^18.2.0",
+    "react-dom": "^18.2.0"
+  },
+  "devDependencies": {
+    "@types/react": "^18.2.0",
+    "@types/react-dom": "^18.2.0",
+    "@vitejs/plugin-react": "^4.2.0",
+    "eslint": "^8.45.0",
+    "eslint-plugin-react": "^7.33.0",
+    "eslint-plugin-react-hooks": "^4.6.0",
+    "vite": "^5.0.0"
+  },
+  "keywords": [
+    "finance",
+    "collection",
+    "microfinance",
+    "daily-collection",
+    "react",
+    "management-system"
+  ],
+  "author": "ngesoffice-sudo",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/ngesoffice-sudo/DAILY_COLLECTION.git"
+  }
+}
